@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+agent_snapshots.pkl
+saved_games.json
+*.tmp
